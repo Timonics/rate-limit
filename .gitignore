@@ -1,0 +1,9 @@
+node_modules
+dist
+
+coverage
+
+.claude
+
+demo/node_modules
+demo/dist
